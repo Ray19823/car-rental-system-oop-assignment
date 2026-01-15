@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# .NET build output
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+# (optional) packages/ if using packages.config
+packages/
+
+# Coverage
+**/TestResults/
+coverage/
+coverage.*
+
+# OS / temp
+*.tmp
+*.temp
